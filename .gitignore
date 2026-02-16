@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (too large for GitHub)
+embeddings.joblib
+Videos/
+audios/
+whisper/
+*.mp3
+*.mp4
+*.wav
+
+# Temporary files
+*.log
+response.txt
+prompt.txt
+
+# OS
+.DS_Store
+Thumbs.db
